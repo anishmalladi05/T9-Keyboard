@@ -1,12 +1,16 @@
 # T9-Keyboard
 T9 Keyboard. Mechanical KeySwitches, uses Circuit Python. 3D printed case and keycaps. SEEEDUINO XIAO RP2040. 9 keys. I made this because I wanted to make a normal keyboard but the microcontroller didn't have enough pins so I decided on this one. I also wanted to try handwiring.
 
+# Demo:
+[Watch the demo video](T9-Demo.mp4)
+<br></br>
+
 # Wiring:
 Here is the wiring diagram.
 <br></br>
 <img width="605" height="935" alt="Screenshot 2026-08-19 at 4 32 02 PM" src="https://github.com/user-attachments/assets/4d339f36-9a0c-4d1c-b97f-e84a1bed8820" />
 <br></br>
-Basically, each switch has one pin gonnected to ground and the other pin connected to any GPIO pin on the SEEEDUINO XIAO. It doesn't matter which one, you can change it very easily in the code by just updating one number:
+Basically, each switch has one pin connected to ground and the other pin connected to any GPIO pin on the SEEEDUINO XIAO. It doesn't matter which one, you can change it very easily in the code by just updating one number:
 <br></br>
 <img width="551" height="202" alt="Screenshot 2026-08-19 at 4 31 31 PM" src="https://github.com/user-attachments/assets/865b9db8-03c6-463a-989e-56894ec479e2" />
 <br></br>
@@ -22,7 +26,7 @@ To solder it all, I recommend using jumper wires.
 <br></br>
 I cut them up into the correct length and then stripped the ends to expose the copper underneath, which I then soldered.
 <br></br>
-The benefit of this technique is that the wires won't unintentially come into contact and short no matter how tangled they are because they are encased in the silicone.
+The benefit of this technique is that the wires won't unintentionally come into contact and short no matter how tangled they are because they are encased in the silicone.
 <br></br>
 Here is an example:
 <br></br>
@@ -35,7 +39,7 @@ Here is an example:
 <img width="1276" height="917" alt="Screenshot 2026-08-19 at 4 23 03 PM" src="https://github.com/user-attachments/assets/194b1b22-f685-4fe6-b1dc-1b7509891cad" />
 
 # Flashing:
-To upload code, click boot on the XIAO, and WHILE HOLDING BOOT, click reset. You will see a drive called RP1-RP2 on you computer. Drag the file called "adafruit-circuitpython-seeeduino_xiao_rp2040-en_US-10.2.1.uf2" from the Git Repo. Now the drive should be called CIRCUITPY. Take the files from the repo and put them on the drive like this:
+To upload code, click boot on the XIAO, and WHILE HOLDING BOOT, click reset. You will see a drive called RP1-RP2 on your computer. Drag the file called "adafruit-circuitpython-seeeduino_xiao_rp2040-en_US-10.2.1.uf2" from the Git Repo. Now the drive should be called CIRCUITPY. Take the files from the repo and put them on the drive like this:
 <br></br>
 <img width="577" height="126" alt="Screenshot 2026-08-19 at 4 47 41 PM" src="https://github.com/user-attachments/assets/09b1e390-951f-465e-bc03-6587b58842bc" />
 <img width="280" height="215" alt="Screenshot 2026-08-19 at 4 47 47 PM" src="https://github.com/user-attachments/assets/8ef7165f-40e3-43bb-8857-faae43646180" />
