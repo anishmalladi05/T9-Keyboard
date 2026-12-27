@@ -50,3 +50,16 @@ That's it. ONLY replace code.py and add the library files to the library. Don't 
 Here is the exploded view, use double sided tape under the baseboard and the XIAO or wherever needed:
 <br></br>
 <img width="672" height="565" alt="Screenshot 2026-08-19 at 5 00 50 PM" src="https://github.com/user-attachments/assets/2aa689e2-53eb-4b07-a150-bf8ce352ac77" />
+
+# BOM:
+
+| Item | Qty | Source | Price (USD) |
+|------|-----|--------|-------------|
+| Seeed Studio XIAO RP2040 | 1 | [Seeed Studio](https://www.seeedstudio.com/XIAO-RP2040-v1-0-p-5026.html) | $4 |
+| MX key switches | 9 | Reused from my old macropads | $0 |
+| Jumper wires | 1 pack | [Amazon](https://www.amazon.com/dp/B0BRTHR2RL) | $4 |
+| M3 x 16 mm socket head cap screws | 6 | [McMaster-Carr](https://www.mcmaster.com/products/socket-head-screws/) | $5 |
+| Double-sided tape | 1 roll | [Amazon](https://www.amazon.com/dp/B0DS5G73XQ) | $10 |
+| **Total** | | | **$23** |
+
+Tools used: Bambu Lab A1 mini with filament ([link](https://bambulab.com/en-us/a1-mini), ~$200) and a soldering kit ([Amazon](https://www.amazon.com/dp/B082F1WKP9), $40). The BOM is also in [BOM.csv](BOM.csv).
